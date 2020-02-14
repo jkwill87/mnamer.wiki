@@ -1,5 +1,1 @@
-# Topics
-
-- Installation
-- Templating
-- Configuration
+Welcome to the mnamer wiki!
