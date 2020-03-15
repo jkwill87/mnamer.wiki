@@ -12,10 +12,10 @@ mnamer attempts to load _preferences_ from a **.mnamer-v2.json** file in the hom
 | --hits              | number                 | limit the maximum number of hits for each query                 |
 | --ignore            | pattern                | ignore files including these words (regex)                      |
 | --mask              | extension(s)           | only process files with given extensions                        |
-| --nocache           |                        | disable and clear result cache                                  |
-| --noguess           |                        | disable best guess fallback; e.g. when no matches, network down |
-| --noreplace         |                        | prevent relocation if it would overwrite a file                 |
-| --nostyle           |                        | disable colours and uses ASCII characters for prompts           |
+| --no-cache          |                        | disable and clear result cache                                  |
+| --no-guess          |                        | disable best guess fallback; e.g. when no matches, network down |
+| --no-overwrite      |                        | prevent relocation if it would overwrite a file                 |
+| --no-style          |                        | disable colours and uses ASCII characters for prompts           |
 | --movie-api         | **`tmdb`** or `omdb`   | set movie api provider                                          |
 | --movie-directory   | path                   | set movie relocation directory                                  |
 | --movie-format      | format                 | set movie renaming format                                       |
