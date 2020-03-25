@@ -44,7 +44,7 @@ In all cases whitespace and punctuation are trimmed and collapsed. Also worth no
 
 ## 00x00 Television Format
 
-- television_format: `{series} {season:02}x{episode:02}{title}{extension}`
+- television_format: `{series} - {season:02}x{episode:02} - {title}{extension}`
 - target: `~/Downloads/Rick.and.Morty.S02E01.WEBRip.x264-RARBG.mp4`
 - result: `~/Downloads/Rick and Morty - 02x01 - A Rickle in Time.mp4`
 
