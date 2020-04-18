@@ -28,7 +28,7 @@ This option will make mnamer available for all user accounts. Generally only rec
 - Uninstall mnamer by running `pipx uninstall mnamer`.
 
 
-# Installing the Latest Development Version from GitHub
+# Installing Latest Development Version from GitHub
 
 So long as unit tests are passing its probably safe to install the latest mnamer version straight from this repository. This requires `git` being installed on your machine. You can pass the `--user` argument here too to install in your home directory.
 
