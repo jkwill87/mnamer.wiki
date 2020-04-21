@@ -1,5 +1,4 @@
-The latest stable version of mnamer can be installed from PyPI, the Python Package Index. **mnamer requires Python 3.6+**.
-
+The latest stable version of mnamer can be installed from PyPI, the Python Package Index. mnamer v2 requires mnamer 3.6+.
 
 # Installing for the Current User
 
