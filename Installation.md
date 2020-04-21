@@ -23,7 +23,7 @@ This option will make mnamer available for all user accounts. Generally only rec
 
 [pipx](https://github.com/pipxproject/pipx) is like a package manager for Python executables. It will install packages under a virtual environment, completely isolating the package and its requirements.
 
-- Install by running `pipx install mnamer.
+- Install by running `pipx install mnamer`.
 - Update by running `pipx upgrade mnamer`.
 - Uninstall mnamer by running `pipx uninstall mnamer`.
 
