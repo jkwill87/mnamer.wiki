@@ -2,8 +2,8 @@
 
 Please a topic below.
 
-- [📦 Installation](Installation)
-- [🤖 Automation](Automation)
-- [✍ Formatting](Formatting)
-- [🛠 Settings](Settings)
-- [🔭 Roadmap](Roadmap)
+- 📦 [Installation](Installation)
+- 🤖 [Automation](Automation)
+- ✍ [Formatting](Formatting)
+- 🛠 [Settings](Settings)
+- 🔭 [Roadmap](Roadmap)
