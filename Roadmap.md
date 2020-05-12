@@ -6,11 +6,11 @@ These are the main features planned for v3, [currently in development](https://g
 
 - a graphical user interface built using tkinter
 - proper subtitle (srt) support
-- i18l support, e.g. a `--lang` setting that will search providers for a given language code
+- language support, e.g. a `--lang` setting that will search providers for a given language code
 
 ## Beyond
 
-- rewritten metadata parser (replacing guessit)
+- a rewritten metadata parser (replacing guessit)
 - support for other media types, e.g. music, podcasts
-- localization
+
 
