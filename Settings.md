@@ -49,7 +49,7 @@ There are many ways to capture this and save it as a file, e.g. using pipes to s
 
 ```bash
 mnamer --config-dump > .mnamer-v2.json.tmp
-  && mv mnamer-v2.json.tmp .mnamer-v2.json
+  && mv .mnamer-v2.json.tmp .mnamer-v2.json
 ```
 
 **Note:** Take care not to write to a location that mnamer reads from because the stream will be created and opened for writing beforehand, resulting in an error. Either output to a temporary file before renaming to .mnamer-v2.json as in the example above, or use a tool like [moreutils' sponge](https://joeyh.name/code/moreutils).
