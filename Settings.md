@@ -48,7 +48,7 @@ It can be used along with other arguments and will include preferences from any 
 There are many ways to capture this and save it as a file, e.g. using pipes to stream the output to a file in MacOS, Linux, and Unix systems:
 
 ```bash
-mnamer --config > .mnamer-v2.json.tmp
+mnamer --config-dump > .mnamer-v2.json.tmp
   && mv mnamer-v2.json.tmp .mnamer-v2.json
 ```
 
