@@ -1,6 +1,6 @@
 # Preferences
 
-mnamer attempts to load _preferences_ from a **.mnamer-v2.json** file in the home directory, the current working directory, and then in each directory up the drive towards the drive root.
+Preferences can either by entered as command line arguments or from a config file.
 
 | Preference          | Arguments              | Description                                                     |
 | :------------------ | :--------------------- | :-------------------------------------------------------------- |
@@ -39,7 +39,35 @@ Whereas preferences configure how mnamer works, _directives_ are one-off paramet
 | --media         | `movie` or `episode` | override media detection                  |
 | --test          |                      | mocks the renaming and moving of files    |
 
-## Saving Preferences
+## Passing IDs
+
+When using `--id` to specify a movie or series id you can can use the following sources for each provider:
+
+| Provider | Accepted IDs |
+| :------- | :----------- |
+| OMDb     | IMDb         |
+| TMDb     | TMDb, IMDb   |
+| TVDb     | TVDb, IMDb   |
+| TVMaze   | TVMaze, TVDb |
+
+# Config Files
+
+mnamer attempts to load _preferences_ from a **.mnamer-v2.json** file in the home directory, the current working directory, and then in each directory up the drive towards the drive root. Config keys are the same as their command line arguments listed above except that dashes are replaced with underscores.
+
+## Config Only Settings
+
+A couple of settings can only be set using a configuration file.
+
+| Key            | Type                 | Description                          |
+| :------------- | :------------------- | :----------------------------------- |
+| api_key_omdb   | STRING               | OMDb API Key                         |
+| api_key_tmdb   | STRING               | TMDb API Key                         |
+| api_key_tvdb   | STRING               | TVDb API Key                         |
+| api_key_tvmaze | STRING               | TVMaze API Key                       |
+| replace_before | DICT[STRING: STRING] | Replacements applied before matching |
+| replace_after  | DICT[STRING: STRING] | Replacements applied after matching  |
+
+## Creating a Config File
 
 The --config-dump directive writes the current program preferences to stdout as json.
 
@@ -53,14 +81,3 @@ mv .mnamer-v2.json.tmp .mnamer-v2.json
 ```
 
 **Note:** Take care not to write to a location that mnamer reads from because the stream will be created and opened for writing beforehand, resulting in an error. Either output to a temporary file before renaming to .mnamer-v2.json as in the example above, or use a tool like [moreutils' sponge](https://joeyh.name/code/moreutils).
-
-## Passing IDs
-
-When using `--id` to specify a movie or series id you can can use the following sources for each provider:
-
-| Provider | Accepted IDs |
-| :------- | :----------- |
-| OMDb     | IMDb         |
-| TMDb     | TMDb, IMDb   |
-| TVDb     | TVDb, IMDb   |
-| TVMaze   | TVMaze, TVDb |
