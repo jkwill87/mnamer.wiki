@@ -2,8 +2,8 @@
 
 Please a topic below.
 
-- 📦 [Installation](Installation)
+- 💾 [Installation](Installation)
 - 🤖 [Automation](Automation)
-- ✍ [Formatting](Formatting)
-- 🛠 [Settings](Settings)
-- 🔭 [Roadmap](https://github.com/jkwill87/mnamer/projects/4)
+- 🖍️ [Formatting](Formatting)
+- 🧰 [Settings](Settings)
+- 🇫🇷 [Internationalization](Internationalization)

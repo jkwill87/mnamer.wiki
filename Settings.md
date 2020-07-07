@@ -11,6 +11,7 @@ Preferences can either by entered as command line arguments or from a config fil
 | -v, --verbose       |                        | increase output verbosity                                       |
 | --hits              | number                 | limit the maximum number of hits for each query                 |
 | --ignore            | pattern                | ignore files including these words (regex)                      |
+| --language          | language               | language used for templating                                    |
 | --mask              | extension(s)           | only process files with given extensions                        |
 | --no-cache          |                        | disable and clear result cache                                  |
 | --no-guess          |                        | disable best guess fallback; e.g. when no matches, network down |
@@ -22,6 +23,8 @@ Preferences can either by entered as command line arguments or from a config fil
 | --episode-api       | **`tvmaze`** or `tvdb` | set episode api provider                                        |
 | --episode-directory | path                   | set episode relocation directory                                |
 | --episode-format    | format                 | set episode renaming format                                     |
+
+**Note:** See [Internationalization](Internationalization) for additional details about the `--language` flag.
 
 # Directives
 
