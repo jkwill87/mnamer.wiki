@@ -22,3 +22,7 @@ Currently language is only supported by the default **TMDb** and **TVDb** provid
 | ukrainian     | uk             | ukr            |
 | danish        | da             | dan            |
 | persian       | fa             | fas            |
+
+# Subtitles
+
+**Protip:** If you are using a configuration files and subtitles are being skipped over make sure that `".srt"` is included under `"mask"`.
