@@ -32,7 +32,16 @@ For those unfamiliar with cron, here's a couple of tips:
 
 ## Docker
 
-Getting an official Docker image on DockerHub is on the roadmap but until then, b3vis has put together [a pretty nifty Dockerfile](https://github.com/b3vis/docker-mnamer) you can use to get set up. Usage and examples are included in the repo.
+You can either build an image from the included [Dockerfile](https://github.com/jkwill87/mnamer) or pull it from the [Docker Hub](https://hub.docker.com/repository/docker/jkwill87/mnamer).
+
+From there you probably want to mount a directory to `/mnt`. If the working directory has config file mnamer will use that, otherwise these can be set as part of the command.
+
+### Example
+
+Suppose you have some movies in /downloads/movies.
+
+- `docker pull jkwill87/mnamer`
+- `docker run --rm --volume=/downloads/movies:/mnt jkwill87/mnamer`
 
 ## Other Options
 
