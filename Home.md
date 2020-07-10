@@ -4,6 +4,6 @@ Please a topic below.
 
 - 💾 [Installation](Installation)
 - 🤖 [Automation](Automation)
-- 🖍️ [Formatting](Formatting)
+- ✍️ [Formatting](Formatting)
 - 🧰 [Settings](Settings)
-- 🇫🇷 [Internationalization](Internationalization)
+- 🌐 [Internationalization](Internationalization)
