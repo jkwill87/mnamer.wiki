@@ -42,9 +42,9 @@ In all cases whitespace and punctuation are trimmed and collapsed. Also worth no
 
 # Examples
 
-## 00x00 Television Format
+## 00x00 Episode Format
 
-- television_format: `{series} - {season:02}x{episode:02} - {title}{extension}`
+- episode_format: `{series} - {season:02}x{episode:02} - {title}{extension}`
 - target: `~/Downloads/Rick.and.Morty.S02E01.WEBRip.x264-RARBG.mp4`
 - result: `~/Downloads/Rick and Morty - 02x01 - A Rickle in Time.mp4`
 
@@ -52,7 +52,7 @@ In all cases whitespace and punctuation are trimmed and collapsed. Also worth no
 
 **Note:** Target file is missing group metadata field in title and will be omitted gracefully
 
-- television_format: `{series} - S{season:02}E{episode:02} - {group} - {title}{extension}`
+- episode_format: `{series} - S{season:02}E{episode:02} - {group} - {title}{extension}`
 - target: `~/Downloads/The.Orville.S01E01.1080p.WEB-DL.DD5.1.H264.mkv`
 - result: `~/Downloads/The Orville - S01E01 - Old Wounds.mkv`
 
