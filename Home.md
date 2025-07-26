@@ -1,6 +1,6 @@
 **Welcome to the mnamer wiki!**
 
-Please a topic below.
+Please select a topic below.
 
 - 💾 [Installation](Installation)
 - 🤖 [Automation](Automation)
